@@ -23,3 +23,12 @@
 .dialog-media.poster-crop{width:min(650px,80vw,70vh);aspect-ratio:1}
 .dialog-media.poster-crop img{width:100%;left:0;top:-8.333%}
 @media(max-width:560px){.teaching-photos{grid-template-columns:1fr}.autograd-photo{max-width:275px}.bootcamp-photo img,.autograd-photo img{height:auto}}
+
+/* November 2026 content sync: maintain readable type without changing layout or crops. */
+body{font-size:16px}
+nav,.contact,.resource-links,.additional-work,.ongoing-list,.publication-list{font-size:14px}
+.intro-body>p:not(.contact){font-size:16px}
+.entry-copy>p,.teaching-intro p,.teaching-entry p,.mentoring-topics,.recordings,#background>p{font-size:16px;line-height:1.7}
+.entry-copy .authors{font-size:14px;line-height:1.65}
+footer,figcaption,.muted,.resource-links .equal-note,.close-dialog,.image-note,dialog>p{font-size:14px}
+@media(max-width:560px){body,.intro-body>p:not(.contact),.entry-copy>p,.teaching-intro p,.teaching-entry p,.mentoring-topics,.recordings,#background>p{font-size:16px}.entry-copy .authors,nav,.contact,.additional-work,.ongoing-list,.publication-list,footer,figcaption,.muted,.resource-links .equal-note,.image-note{font-size:14px}}
